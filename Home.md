@@ -1,3 +1,6 @@
+### Title:	Install - Rust programming language
+  * Url:	https://www.rust-lang.org/tools/install
+
 Rust also brings contemporary **developer tools** to the systems programming world:
 
 * **Cargo**, the included **dependency manager and build tool**, makes adding, compiling, and managing dependencies painless and consistent across the Rust ecosystem.
