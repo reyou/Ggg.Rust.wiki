@@ -1,3 +1,5 @@
+**println!** calls a **Rust macro**. If it called a function instead, it would be entered as **println** (without the !). 
+
 ### Writing and Running a Rust Program
 The **main function is special**: it is always the first code that runs in every executable Rust program. 
 
