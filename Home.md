@@ -1,3 +1,16 @@
+### Writing and Running a Rust Program
+The **main function is special**: it is always the first code that runs in every executable Rust program. 
+
+```
+fn main(){
+    println!("Hello, world!")
+}
+```
+```
+C:\Users\dj_re\.cargo\bin\rustc main.rs
+main.exe
+```
+
 ### Title:	Install - Rust programming language
   * Url:	https://www.rust-lang.org/tools/install
 
