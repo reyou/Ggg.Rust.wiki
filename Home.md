@@ -1,3 +1,5 @@
+In Rust, packages of code are referred to as **crates**.
+
 **println!** calls a **Rust macro**. If it called a function instead, it would be entered as **println** (without the !). 
 
 ### Writing and Running a Rust Program
