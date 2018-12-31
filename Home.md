@@ -1,3 +1,17 @@
+`the let mut guess = String::new();` line has created a mutable variable that is currently bound to a new, empty instance of a String.
+Some languages call this a **static method**.
+
+```
+let mut guess = String::new();
+```
+
+In Rust, **variables are immutable by default**.
+
+```
+let foo = 5; // immutable
+let mut bar = 5; // mutable
+```
+
 In Rust, packages of code are referred to as **crates**.
 
 **println!** calls a **Rust macro**. If it called a function instead, it would be entered as **println** (without the !). 
