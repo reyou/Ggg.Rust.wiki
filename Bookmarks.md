@@ -1,3 +1,6 @@
+* Title:	Introduction - The Cargo Book
+  * Url:	https://doc.rust-lang.org/cargo/
+
 * Title:	passcod/cargo-watch: Watches over your Cargo project's source
   * Url:	https://github.com/passcod/cargo-watch
 
