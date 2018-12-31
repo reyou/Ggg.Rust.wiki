@@ -5,6 +5,15 @@ $ cargo build
    Compiling hello_cargo v0.1.0 (file:///projects/hello_cargo)
     Finished dev [unoptimized + debuginfo] target(s) in 2.85 secs
 ```
+
+We just built a project with cargo build and ran it with ./target/debug/hello_cargo, but we can also use cargo run to compile the code and then run the resulting executable all in one command:
+
+```
+$ cargo run
+    Finished dev [unoptimized + debuginfo] target(s) in 0.0 secs
+     Running `target/debug/hello_cargo`
+Hello, world!
+```
 ![](https://i.imgur.com/Kl1cNto.png)
 
 Cargo is Rust’s **build system** and **package manager**. Most Rustaceans use this tool to manage their Rust projects because Cargo handles a lot of tasks for you, such as **building your code**, **downloading the libraries** your code depends on, and **building those libraries**. (We call libraries your code needs **dependencies**.)
