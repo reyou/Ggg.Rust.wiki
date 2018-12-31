@@ -1,3 +1,10 @@
+### Source code formatting, run
+
+```
+$ cargo fmt --all
+$ cargo run
+```
+
 ### Building for Release
 ```
 $ cargo build --release
