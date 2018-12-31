@@ -1,3 +1,8 @@
+### Building for Release
+```
+$ cargo build --release
+```
+
 ### Building and Running a Cargo Project
 
 ```
