@@ -1,3 +1,6 @@
+* Title:	passcod/cargo-watch: Watches over your Cargo project's source
+  * Url:	https://github.com/passcod/cargo-watch
+
 * Title:	toml-lang/toml: Tom's Obvious, Minimal Language
   * Url:	https://github.com/toml-lang/toml
 
