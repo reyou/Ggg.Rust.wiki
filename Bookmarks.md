@@ -1,3 +1,6 @@
+* Title:	rust-lang/rustfmt: Format Rust code
+  * Url:	https://github.com/rust-lang/rustfmt
+
 * Title:	Introduction - The Cargo Book
   * Url:	https://doc.rust-lang.org/cargo/
 
